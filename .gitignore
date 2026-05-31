@@ -22,3 +22,6 @@ fuzz/*-fuzzer
 tags
 tmux
 tmux.1.*
+
+# Weekly security audit artifacts
+.audit/
